@@ -3,7 +3,7 @@
 
 ## Overview
 
-This project was conducted as part of the Video Sequence Analysis course of the MSc Vision and Machine Intelligence (VMI) at Université Paris Cité (2026–2027).
+This project was conducted as part of the MSc Vision and Machine Intelligence (VMI) at Université Paris Cité (2026–2027).
 
 The objective is to estimate the intrinsic and extrinsic parameters of a smartphone camera using a checkerboard-based calibration approach.
 
